@@ -1,0 +1,16 @@
+node_modules/
+.env
+*.log
+coverage/
+.DS_Store
+# Archivos de entorno
+.env.*
+!.env.example
+
+# Archivos temporales
+*.tmp
+*.bak
+
+# Archivos de editores
+.vscode/
+.idea/
