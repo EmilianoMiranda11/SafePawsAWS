@@ -84,6 +84,12 @@ El esquema SQL se encuentra en:
 database/postgres/schema.sql
 ```
 
+Al iniciar el backend, se agrega automáticamente `animals.deleted_at` si aún
+no existe. También puedes aplicar manualmente
+`database/postgres/migrations/20261203_add_animal_deleted_at.sql` antes de
+iniciar el backend. Al eliminar un animal desde la administración, se retirará
+del catálogo y se conservarán sus solicitudes e historial de adopción.
+
 La base de datos utiliza PostgreSQL y contiene las tablas principales:
 
 - organizations

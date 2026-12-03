@@ -4,7 +4,7 @@ const getAnimals = async (req, res) => {
     try {
         const result = await pool.query(
             `SELECT * FROM animals
-             WHERE organization_id = $1
+             WHERE organization_id = $1 AND deleted_at IS NULL
              ORDER BY created_at DESC`,
             [req.user.organization_id]
         );
@@ -27,7 +27,9 @@ const getAnimalById = async (req, res) => {
     try {
         const result = await pool.query(
             `SELECT * FROM animals
-             WHERE animal_id = $1 AND organization_id = $2`,
+             WHERE animal_id = $1
+               AND organization_id = $2
+               AND deleted_at IS NULL`,
             [req.params.id, req.user.organization_id]
         );
 
@@ -136,7 +138,9 @@ const updateAnimal = async (req, res) => {
                  gender = COALESCE($5, gender),
                  description = COALESCE($6, description),
                  status = COALESCE($7, status)
-             WHERE animal_id = $8 AND organization_id = $9
+             WHERE animal_id = $8
+               AND organization_id = $9
+               AND deleted_at IS NULL
              RETURNING *`,
             [
                 name ?? null,
@@ -175,8 +179,11 @@ const updateAnimal = async (req, res) => {
 const deleteAnimal = async (req, res) => {
     try {
         const result = await pool.query(
-            `DELETE FROM animals
-             WHERE animal_id = $1 AND organization_id = $2
+            `UPDATE animals
+             SET deleted_at = CURRENT_TIMESTAMP
+             WHERE animal_id = $1
+               AND organization_id = $2
+               AND deleted_at IS NULL
              RETURNING animal_id`,
             [req.params.id, req.user.organization_id]
         );
@@ -190,7 +197,7 @@ const deleteAnimal = async (req, res) => {
 
         res.json({
             success: true,
-            message: 'Animal eliminado correctamente'
+            message: 'Animal retirado del catálogo; su historial de adopciones se conserva'
         });
     } catch (error) {
         console.error('Error al eliminar animal:', error.message);

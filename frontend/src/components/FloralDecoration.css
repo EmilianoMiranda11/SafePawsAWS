@@ -1,0 +1,105 @@
+.sp-floral-decoration {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.sp-floral-corner {
+  position: absolute;
+  top: -34px;
+  left: -34px;
+  width: 145px;
+  height: 145px;
+  border-bottom-right-radius: 100%;
+  background: rgba(107, 142, 120, 0.22);
+}
+
+.sp-floral-side {
+  position: absolute;
+  top: 50%;
+  width: 96px;
+  height: auto;
+  opacity: 0.9;
+  transform: translateY(-50%);
+}
+
+.sp-floral-side-left {
+  left: 12px;
+}
+
+.sp-floral-side-right {
+  right: 12px;
+}
+
+.sp-floral-decoration--compact .sp-floral-corner {
+  top: -24px;
+  left: -24px;
+  width: 94px;
+  height: 94px;
+}
+
+.sp-floral-decoration--compact .sp-floral-side {
+  width: 58px;
+  opacity: 0.58;
+}
+
+.sp-floral-decoration--compact .sp-floral-side-left {
+  top: 30%;
+  left: -8px;
+}
+
+.sp-floral-decoration--compact .sp-floral-side-right {
+  top: 74%;
+  right: -8px;
+}
+
+.hero-banner--floral > *:not(.sp-floral-decoration) {
+  position: relative;
+  z-index: 1;
+}
+
+.sp-story-card > .sp-floral-decoration,
+.sp-catalog-hero > .sp-floral-decoration,
+.sp-login-card > .sp-floral-decoration {
+  z-index: 0;
+}
+
+.sp-login-page .sp-login-card {
+  position: relative;
+  overflow: hidden;
+  background-color: #f2ede4;
+}
+
+.sp-login-brand,
+.sp-login-error,
+.sp-login-notice,
+.sp-login-form,
+.sp-login-switch {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 700px) {
+  .sp-floral-corner {
+    top: -26px;
+    left: -26px;
+    width: 108px;
+    height: 108px;
+  }
+
+  .sp-floral-side {
+    width: 64px;
+    opacity: 0.68;
+  }
+
+  .sp-floral-side-left {
+    left: -8px;
+  }
+
+  .sp-floral-side-right {
+    right: -8px;
+  }
+}

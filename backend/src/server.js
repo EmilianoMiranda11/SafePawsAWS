@@ -8,6 +8,9 @@ const PORT = process.env.PORT || 3000;
 const startServer = async () => {
     try {
         await testConnection();
+        await pool.query(
+            'ALTER TABLE animals ADD COLUMN IF NOT EXISTS deleted_at TIMESTAMP'
+        );
 
         const server = app.listen(PORT, '0.0.0.0', () => {
             console.log(`

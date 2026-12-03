@@ -69,7 +69,9 @@ const createAdoption = async (req, res) => {
         const animal = await pool.query(
             `SELECT animal_id, status
              FROM animals
-             WHERE animal_id = $1 AND organization_id = $2`,
+             WHERE animal_id = $1
+               AND organization_id = $2
+               AND deleted_at IS NULL`,
             [animal_id, req.user.organization_id]
         );
 
@@ -168,6 +170,7 @@ const updateAdoptionStatus = async (req, res) => {
                  SET status = 'ADOPTED'
                  WHERE animal_id = $1
                    AND organization_id = $2
+                   AND deleted_at IS NULL
                    AND status = 'AVAILABLE'
                  RETURNING animal_id`,
                 [adoption.animal_id, req.user.organization_id]

@@ -1,0 +1,290 @@
+.sp-org-hero-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 920px;
+  margin: 2rem auto 2.25rem;
+}
+
+.sp-org-back-button {
+  position: absolute;
+  top: 0;
+  left: -58px;
+
+  width: 44px;
+  height: 44px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  border: 1px solid rgba(107, 142, 120, 0.28);
+  border-radius: 50%;
+
+  background-color: var(--arena, #F2EDE4);
+  color: #526B59;
+
+  cursor: pointer;
+  z-index: 2;
+
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.sp-org-back-button:hover {
+  background-color: #6B8E78;
+  color: #FFFFFF;
+
+  transform: translateX(-3px);
+
+  box-shadow: 0 5px 15px rgba(38, 51, 43, 0.12);
+}
+
+.sp-org-back-button:active {
+  transform: scale(0.94);
+}
+
+.sp-org-back-button:focus-visible {
+  outline: 2px solid #6B8E78;
+  outline-offset: 4px;
+}
+
+.sp-story-card.sp-org-hero {
+  display: block;
+
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+
+  margin: 0;
+  padding: 2.75rem 2.5rem;
+
+  border-radius: 26px;
+
+  text-align: center;
+}
+
+.sp-org-hero .sp-story-content {
+  width: 100%;
+  max-width: 760px;
+
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+.sp-org-heading {
+  font-family: "Fraunces", Georgia, serif;
+
+  font-size: clamp(1.85rem, 3.5vw, 2.65rem);
+  font-weight: 600;
+  line-height: 1.25;
+
+  color: #26332B;
+
+  margin: 1.25rem 0 1.4rem;
+
+  text-align: center;
+}
+
+
+/* SEGUNDA LÍNEA EN CURSIVA VERDE */
+
+.sp-org-heading-accent {
+  display: block;
+
+  font-family: "Fraunces", Georgia, serif;
+
+  font-size: 1.06em;
+  font-style: italic;
+  font-weight: 400;
+
+  color: var(--salvia, #6B8E78);
+
+  margin-top: 0.2rem;
+}
+
+.sp-org-hero .sp-org-description {
+  max-width: 650px;
+
+  margin: 0 auto;
+
+  font-size: 1rem;
+  line-height: 1.8;
+
+  color: #5C6B61;
+
+  text-align: center;
+}
+
+.sp-org-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+
+  gap: 1.35rem;
+
+  width: 100%;
+  max-width: 920px;
+
+  margin: 0 auto;
+}
+
+.sp-org-card {
+  background-color: var(--arena, #F2EDE4);
+
+  border: 1px solid rgba(107, 142, 120, 0.28);
+  border-radius: 22px;
+
+  padding: 1.5rem;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  gap: 1rem;
+
+  min-width: 0;
+
+  box-shadow: 0 12px 28px rgba(38, 51, 43, 0.05);
+}
+
+.sp-org-card-tag {
+  display: inline-block;
+
+  background-color: rgba(107, 142, 120, 0.16);
+  color: var(--salvia, #6B8E78);
+
+  font-size: 0.74rem;
+  font-weight: 700;
+
+  padding: 0.28rem 0.75rem;
+
+  border-radius: 999px;
+
+  margin-bottom: 0.75rem;
+}
+
+.sp-org-card-name {
+  margin: 0 0 0.45rem;
+
+  font-family: "Fraunces", Georgia, serif;
+
+  font-size: 1.45rem;
+
+  color: #26332B;
+
+  overflow-wrap: anywhere;
+}
+
+.sp-org-card-info {
+  margin: 0 0 0.5rem;
+
+  font-size: 0.85rem;
+  line-height: 1.6;
+
+  color: rgba(38, 51, 43, 0.72);
+
+  overflow-wrap: anywhere;
+}
+
+.sp-org-card-info:last-child {
+  margin-bottom: 0;
+}
+
+
+/* BOTÓN PARA CONSULTAR ANIMALES */
+
+.sp-org-card-button {
+  width: 100%;
+  justify-content: center;
+
+  text-align: center;
+
+  background-color: var(--salvia, #6B8E78);
+  box-shadow: 0 6px 16px rgba(107, 142, 120, 0.25);
+}
+
+.sp-org-card-button:hover {
+  background-color: #567662;
+}
+
+@media (max-width: 1100px) {
+
+  .sp-org-hero-wrapper,
+  .sp-org-grid {
+    width: calc(100% - 116px);
+  }
+
+}
+
+@media (max-width: 700px) {
+
+  .sp-org-hero-wrapper {
+    width: 100%;
+
+    margin: 1rem auto 1.75rem;
+
+    padding-top: 56px;
+  }
+
+  .sp-org-back-button {
+    top: 0;
+    left: 0;
+
+    width: 40px;
+    height: 40px;
+  }
+
+  .sp-story-card.sp-org-hero {
+    padding: 2rem 1.25rem;
+
+    border-radius: 22px;
+  }
+
+  .sp-org-heading {
+    font-size: 1.8rem;
+
+    margin: 1rem 0 1.25rem;
+  }
+
+  .sp-org-heading-accent {
+    font-size: 1em;
+  }
+
+  .sp-org-hero .sp-org-description {
+    font-size: 0.9rem;
+    line-height: 1.7;
+  }
+
+  .sp-org-grid {
+    width: 100%;
+
+    grid-template-columns: 1fr;
+
+    gap: 1rem;
+  }
+
+  .sp-org-card {
+    padding: 1.25rem;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .sp-org-back-button {
+    transition: none;
+  }
+
+  .sp-org-back-button:hover,
+  .sp-org-back-button:active {
+    transform: none;
+  }
+
+}

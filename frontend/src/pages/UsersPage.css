@@ -1,0 +1,331 @@
+.users-create-card {
+  display: grid;
+  grid-template-columns: minmax(250px, 0.8fr) minmax(0, 1.4fr);
+  overflow: hidden;
+  margin-bottom: 2.4rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+}
+
+.users-create-intro {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  background:
+    radial-gradient(circle at 100% 0%, rgba(217, 125, 84, 0.06), transparent 36%),
+    linear-gradient(145deg, rgba(107, 142, 120, 0.22), rgba(107, 142, 120, 0.15)),
+    var(--surface-soft);
+  color: var(--ink);
+}
+
+.users-create-intro::after {
+  position: absolute;
+  z-index: -1;
+  right: -3.2rem;
+  bottom: -4.5rem;
+  width: 12rem;
+  height: 12rem;
+  border: 1px solid rgba(107, 142, 120, 0.1);
+  border-radius: 50%;
+  box-shadow: 0 0 0 1.4rem rgba(107, 142, 120, 0.025), 0 0 0 2.8rem rgba(107, 142, 120, 0.018);
+  content: '';
+}
+
+.users-create-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+.users-create-icon {
+  display: grid;
+  width: 3.2rem;
+  height: 3.2rem;
+  place-items: center;
+  border: 1px solid rgba(107, 142, 120, 0.18);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.7);
+  font-size: 1.4rem;
+}
+
+.users-role-badge {
+  padding: 0.35rem 0.7rem;
+  border: 1px solid rgba(107, 142, 120, 0.2);
+  border-radius: 999px;
+  background: var(--sage-soft);
+  color: var(--sage-deep);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+
+.users-section-kicker {
+  color: var(--sage-deep);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.users-create-intro .users-section-kicker {
+  color: var(--sage-deep);
+}
+
+.users-create-intro h2,
+.users-team-heading h2 {
+  margin: 0.35rem 0 0;
+  font-size: clamp(1.45rem, 2.5vw, 1.85rem);
+}
+
+.users-create-intro h2 {
+  max-width: 310px;
+  color: var(--ink);
+  line-height: 1.15;
+}
+
+.users-create-description {
+  max-width: 340px;
+  margin: 0.7rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+
+.users-permission-preview {
+  display: grid;
+  gap: 0.7rem;
+  margin-top: 2rem;
+  font-size: 0.8rem;
+}
+
+.users-permission-title {
+  margin-bottom: 0.1rem;
+  color: var(--ink-soft);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.users-permission-preview span:not(.users-permission-title) {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.users-permission-preview b {
+  display: grid;
+  width: 1.2rem;
+  height: 1.2rem;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--sage-soft);
+  color: var(--sage-deep);
+  font-size: 0.7rem;
+}
+
+.users-create-form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.4rem;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.users-create-form-heading h3 {
+  margin: 0.3rem 0 0;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.2rem;
+  letter-spacing: -0.02em;
+}
+
+.users-create-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.users-create-fields .field {
+  gap: 0.45rem;
+}
+
+.users-create-fields .field input {
+  min-height: 48px;
+  border-color: rgba(38, 51, 43, 0.15);
+  background: var(--surface-soft);
+}
+
+.users-field-hint {
+  color: var(--ink-soft);
+  font-size: 0.74rem;
+}
+
+.users-create-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--border);
+  color: var(--ink-soft);
+  font-size: 0.76rem;
+}
+
+.users-create-button {
+  min-width: 185px;
+  min-height: 46px;
+  box-shadow: 0 9px 18px rgba(217, 125, 84, 0.2);
+}
+
+.users-team-section {
+  display: grid;
+  gap: 1rem;
+}
+
+.users-team-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.users-team-heading h2 {
+  font-size: clamp(1.4rem, 2.2vw, 1.7rem);
+}
+
+.users-team-heading p {
+  margin: 0.35rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.86rem;
+}
+
+.users-member-count {
+  flex: 0 0 auto;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--sage-deep);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.users-table-card {
+  position: relative;
+  overflow: auto;
+  padding: 0;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+
+.users-table-card > .sp-floral-decoration {
+  inset: 0 0 auto;
+  height: 70px;
+}
+
+.users-table-card table {
+  position: relative;
+  z-index: 1;
+  min-width: 680px;
+}
+
+.users-table-card th {
+  background: transparent;
+}
+
+.users-table-card tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.users-table-card tbody tr:hover {
+  background: rgba(107, 142, 120, 0.055);
+}
+
+.users-member-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.users-member-avatar {
+  display: grid;
+  width: 2.2rem;
+  height: 2.2rem;
+  flex: 0 0 2.2rem;
+  place-items: center;
+  border: 1px solid rgba(107, 142, 120, 0.18);
+  border-radius: 50%;
+  background: var(--sage-soft);
+  color: var(--sage-deep);
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.users-empty-state {
+  background: var(--surface);
+}
+
+.users-detail-header {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    linear-gradient(120deg, rgba(107, 142, 120, 0.12), transparent 58%),
+    var(--bg-sand);
+}
+
+.users-detail-header > :not(.sp-floral-decoration) {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 780px) {
+  .users-create-card {
+    grid-template-columns: 1fr;
+  }
+
+  .users-create-intro {
+    padding-bottom: 1.5rem;
+  }
+
+  .users-create-topline {
+    margin-bottom: 1.35rem;
+  }
+
+  .users-permission-preview {
+    grid-template-columns: 1fr 1fr;
+    margin-top: 1.4rem;
+  }
+
+  .users-permission-title {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 560px) {
+  .users-create-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .users-create-actions,
+  .users-team-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .users-create-button {
+    width: 100%;
+  }
+
+  .users-member-count {
+    align-self: flex-start;
+  }
+
+  .users-permission-preview {
+    grid-template-columns: 1fr;
+  }
+}

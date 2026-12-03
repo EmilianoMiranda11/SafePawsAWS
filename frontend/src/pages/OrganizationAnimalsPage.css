@@ -1,0 +1,690 @@
+.sp-catalog-content {
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.sp-catalog-page .sp-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+.sp-catalog-species-summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: -0.75rem auto 1.75rem;
+}
+
+.sp-catalog-species-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 42px;
+  padding: 0.42rem 0.7rem;
+  border: 1px solid rgba(107, 142, 120, 0.25);
+  border-radius: 999px;
+  background-color: #FFFFFF;
+  color: #355342;
+  font-size: 0.83rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  box-shadow: 0 3px 10px rgba(38, 51, 43, 0.05);
+}
+
+.sp-catalog-species-badge-dogs {
+  border-color: rgba(107, 142, 120, 0.3);
+  background-color: #F1F6F2;
+}
+
+.sp-catalog-species-badge-cats {
+  border-color: rgba(217, 125, 84, 0.28);
+  background-color: #FBF1EC;
+}
+
+.sp-catalog-species-icon {
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
+.sp-catalog-species-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.45rem;
+  height: 1.45rem;
+  padding: 0 0.32rem;
+  border-radius: 50%;
+  background-color: rgba(107, 142, 120, 0.17);
+  color: #355342;
+  font-size: 0.74rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.sp-catalog-species-badge-cats .sp-catalog-species-count {
+  background-color: rgba(217, 125, 84, 0.16);
+  color: #8D4E31;
+}
+
+.sp-catalog-hero-wrapper {
+  position: relative;
+  width: 100%;
+  margin: 2rem auto 1.75rem;
+}
+
+.sp-catalog-hero {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  box-sizing: border-box;
+
+  background-color: var(--arena, #F2EDE4);
+
+  border-radius: 26px;
+
+  padding: 2.5rem 2rem;
+
+  text-align: center;
+
+  box-shadow: 0 12px 30px rgba(38, 51, 43, 0.04);
+}
+
+.sp-catalog-hero > :not(.sp-floral-decoration) {
+  position: relative;
+  z-index: 1;
+}
+
+.sp-catalog-hero .sp-story-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: var(--hueso, #FAF8F3);
+
+  color: var(--salvia, #6B8E78);
+
+  padding: 0.4rem 1rem;
+
+  border-radius: 999px;
+
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+}
+
+.sp-catalog-title {
+  font-family: "Fraunces", Georgia, serif;
+
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  font-style: italic;
+  font-weight: 400;
+
+  line-height: 1.2;
+
+  color: var(--salvia, #6B8E78);
+
+  margin: 1.15rem 0 0.85rem;
+
+  text-align: center;
+
+  overflow-wrap: anywhere;
+}
+
+.sp-catalog-description {
+  max-width: 620px;
+
+  margin: 0 auto;
+
+  color: #5C6B61;
+
+  font-size: 1rem;
+  line-height: 1.75;
+
+  text-align: center;
+}
+
+.sp-catalog-back-button {
+  position: absolute;
+
+  top: 0;
+  left: -58px;
+
+  width: 44px;
+  height: 44px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  border: 1px solid rgba(107, 142, 120, 0.28);
+  border-radius: 50%;
+
+  background-color: var(--arena, #F2EDE4);
+
+  color: #526B59;
+
+  cursor: pointer;
+
+  z-index: 2;
+
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.sp-catalog-back-button:hover {
+  background-color: #6B8E78;
+
+  color: #FFFFFF;
+
+  transform: translateX(-3px);
+
+  box-shadow: 0 5px 15px rgba(38, 51, 43, 0.12);
+}
+
+.sp-catalog-back-button:active {
+  transform: scale(0.94);
+}
+
+.sp-catalog-back-button:focus-visible {
+  outline: 2px solid #6B8E78;
+  outline-offset: 4px;
+}
+
+.sp-catalog-carousel {
+  scroll-margin-top: 5.5rem;
+
+  background-color: var(--arena, #F2EDE4);
+
+  border: 1px solid rgba(107, 142, 120, 0.25);
+  border-radius: 24px;
+
+  padding: 1.75rem;
+
+  margin-bottom: 1.5rem;
+
+  box-sizing: border-box;
+
+  box-shadow: 0 12px 30px rgba(38, 51, 43, 0.05);
+}
+
+.sp-catalog-carousel-header {
+  display: flex;
+
+  align-items: baseline;
+  justify-content: space-between;
+
+  gap: 1rem;
+
+  flex-wrap: wrap;
+
+  margin-bottom: 1.15rem;
+}
+
+.sp-catalog-section-title {
+  font-family: "Fraunces", Georgia, serif;
+
+  font-size: clamp(1.4rem, 2.5vw, 1.7rem);
+  font-weight: 500;
+
+  color: #26332B;
+
+  line-height: 1.3;
+
+  margin: 0;
+}
+
+.sp-catalog-section-subtitle {
+  margin: 0.4rem 0 0;
+
+  font-size: 0.9rem;
+  line-height: 1.6;
+
+  color: #5C6B61;
+}
+
+.sp-catalog-counter {
+  font-size: 0.82rem;
+  font-weight: 700;
+
+  color: var(--salvia, #6B8E78);
+
+  background-color: var(--hueso, #FAF8F3);
+
+  padding: 0.3rem 0.8rem;
+
+  border-radius: 999px;
+}
+
+.sp-catalog-empty,
+.sp-catalog-loading {
+  background-color: var(--hueso, #FAF8F3);
+
+  border-radius: 18px;
+
+  padding: 1.5rem;
+
+  text-align: center;
+
+  color: #5C6B61;
+
+  font-size: 0.95rem;
+
+  line-height: 1.7;
+}
+
+.sp-catalog-loading {
+  padding: 2rem;
+
+  margin-bottom: 1.5rem;
+}
+
+.sp-catalog-pet-card {
+  background-color: var(--hueso, #FAF8F3);
+
+  border-radius: 20px;
+
+  padding: 1.35rem;
+
+  border: 1px solid rgba(38, 51, 43, 0.08);
+}
+
+.sp-catalog-pet-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+
+  gap: 1.35rem;
+
+  align-items: center;
+}
+
+.sp-catalog-portrait {
+  background-color: rgba(107, 142, 120, 0.1);
+
+  border-radius: 16px;
+
+  padding: 0.75rem;
+
+  max-height: 240px;
+
+  display: grid;
+
+  place-items: center;
+}
+
+.sp-catalog-portrait-inner {
+  width: 100%;
+
+  max-width: 240px;
+  max-height: 210px;
+}
+
+.sp-catalog-pet-information {
+  min-width: 0;
+}
+
+.sp-catalog-pet-labels {
+  display: flex;
+
+  align-items: center;
+
+  gap: 0.5rem;
+
+  flex-wrap: wrap;
+
+  margin-bottom: 0.6rem;
+}
+
+.sp-catalog-available {
+  background-color: rgba(107, 142, 120, 0.18);
+
+  color: #26332B;
+
+  font-size: 0.75rem;
+  font-weight: 700;
+
+  padding: 0.24rem 0.7rem;
+
+  border-radius: 999px;
+}
+
+.sp-catalog-breed {
+  font-size: 0.84rem;
+
+  color: rgba(38, 51, 43, 0.72);
+}
+
+.sp-catalog-pet-name {
+  font-family: "Fraunces", Georgia, serif;
+
+  font-size: 1.8rem;
+
+  font-style: italic;
+  font-weight: 500;
+
+  color: var(--salvia, #6B8E78);
+
+  margin: 0 0 0.65rem;
+
+  overflow-wrap: anywhere;
+}
+
+.sp-catalog-pet-details {
+  display: flex;
+
+  gap: 0.5rem;
+
+  flex-wrap: wrap;
+
+  margin-bottom: 0.75rem;
+
+  font-size: 0.84rem;
+  font-weight: 600;
+
+  color: #26332B;
+}
+
+.sp-catalog-care-labels {
+  display: flex;
+
+  gap: 0.45rem;
+
+  flex-wrap: wrap;
+
+  margin-bottom: 0.85rem;
+}
+
+.sp-catalog-care-label {
+  background-color: rgba(107, 142, 120, 0.18);
+
+  color: #26332B;
+
+  font-size: 0.78rem;
+  font-weight: 700;
+
+  padding: 0.25rem 0.7rem;
+
+  border-radius: 999px;
+}
+
+.sp-catalog-pet-story {
+  margin: 0;
+
+  font-size: 0.92rem;
+  line-height: 1.75;
+
+  color: rgba(38, 51, 43, 0.82);
+
+  overflow-wrap: anywhere;
+}
+
+.sp-catalog-controls {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  flex-wrap: wrap;
+
+  gap: 0.75rem;
+
+  margin-top: 1.15rem;
+  padding-top: 0.85rem;
+
+  border-top: 1px solid rgba(38, 51, 43, 0.1);
+}
+
+.sp-catalog-controls .sp-btn-secondary {
+  min-width: 142px;
+  min-height: 50px;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.15rem;
+  border: 1px solid rgba(107, 142, 120, 0.3);
+  border-radius: 999px;
+  background-color: #FFFFFF;
+  color: #355342;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(38, 51, 43, 0.06);
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.sp-catalog-controls .sp-btn-secondary:hover {
+  border-color: #6B8E78;
+  background-color: #F1F6F2;
+  box-shadow: 0 7px 16px rgba(38, 51, 43, 0.1);
+  transform: translateY(-2px);
+}
+
+.sp-catalog-controls .sp-catalog-next {
+  border-color: #6B8E78;
+  background-color: #6B8E78;
+  color: #FFFFFF;
+  box-shadow: 0 6px 16px rgba(107, 142, 120, 0.24);
+}
+
+.sp-catalog-controls .sp-catalog-next:hover {
+  border-color: #567662;
+  background-color: #567662;
+  color: #FFFFFF;
+}
+
+.sp-catalog-controls .sp-btn-secondary:focus-visible,
+.sp-catalog-indicators .sp-indicator:focus-visible {
+  outline: 3px solid rgba(107, 142, 120, 0.42);
+  outline-offset: 3px;
+}
+
+.sp-catalog-indicators {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+  gap: 0.2rem;
+
+  flex-wrap: wrap;
+}
+
+.sp-catalog-indicators .sp-indicator {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.sp-catalog-indicators .sp-indicator::after {
+  content: '';
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background-color: rgba(38, 51, 43, 0.2);
+  transition:
+    width 0.2s ease,
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.sp-catalog-indicators .sp-indicator.active::after {
+  width: 22px;
+  background-color: #D97D54;
+}
+
+.sp-catalog-botanical {
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  gap: 1.25rem;
+
+  margin: 2.25rem auto 0.5rem;
+
+  opacity: 0.9;
+}
+
+.sp-catalog-botanical svg {
+  max-width: 32%;
+}
+
+
+@media (max-width: 1100px) {
+
+  .sp-catalog-page .sp-header {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .sp-catalog-content {
+    width: calc(100% - 116px);
+  }
+
+}
+
+@media (max-width: 700px) {
+
+  .sp-catalog-page .sp-header {
+    justify-content: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .sp-catalog-page .sp-nav {
+    order: 3;
+    width: 100%;
+    gap: 0.4rem;
+  }
+
+  .sp-catalog-species-badge {
+    flex: 1 1 auto;
+  }
+
+  .sp-catalog-page .sp-login-pill {
+    margin-left: auto;
+  }
+
+  .sp-catalog-content {
+    width: 100%;
+  }
+
+  .sp-catalog-hero-wrapper {
+    margin: 1rem auto 1.5rem;
+
+    padding-top: 56px;
+  }
+
+  .sp-catalog-back-button {
+    top: 0;
+    left: 0;
+
+    width: 40px;
+    height: 40px;
+  }
+
+  .sp-catalog-hero {
+    padding: 2rem 1.25rem;
+
+    border-radius: 22px;
+  }
+
+  .sp-catalog-title {
+    font-size: clamp(1.9rem, 8vw, 2.5rem);
+  }
+
+  .sp-catalog-description {
+    font-size: 0.9rem;
+  }
+
+  .sp-catalog-carousel {
+    padding: 1.15rem;
+
+    border-radius: 20px;
+  }
+
+  .sp-catalog-section-title {
+    font-size: 1.4rem;
+  }
+
+  .sp-catalog-section-subtitle {
+    font-size: 0.85rem;
+  }
+
+  .sp-catalog-pet-card {
+    padding: 1rem;
+  }
+
+  .sp-catalog-pet-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sp-catalog-empty {
+    padding: 1.25rem;
+
+    font-size: 0.85rem;
+  }
+
+  .sp-catalog-controls {
+    justify-content: center;
+  }
+
+  .sp-catalog-controls .sp-btn-secondary {
+    min-width: 0;
+    flex: 1 1 120px;
+  }
+
+  .sp-catalog-indicators {
+    order: 3;
+
+    width: 100%;
+  }
+
+  .sp-catalog-botanical {
+    gap: 0.5rem;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .sp-catalog-controls .sp-btn-secondary,
+  .sp-catalog-indicators .sp-indicator::after {
+    transition: none;
+  }
+
+  .sp-catalog-controls .sp-btn-secondary:hover {
+    transform: none;
+  }
+
+  .sp-catalog-back-button {
+    transition: none;
+  }
+
+  .sp-catalog-back-button:hover,
+  .sp-catalog-back-button:active {
+    transform: none;
+  }
+
+}

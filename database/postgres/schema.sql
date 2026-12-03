@@ -21,6 +21,13 @@ CREATE TABLE roles (
     description TEXT
 );
 
+INSERT INTO roles (name, description)
+VALUES
+    ('ADMIN', 'Administra la organización y sus usuarios'),
+    ('CAPTURISTA', 'Registra y actualiza animales y adopciones'),
+    ('LECTOR', 'Consulta la información de la organización')
+ON CONFLICT (name) DO NOTHING;
+
 -- 3. USUARIOS
 CREATE TABLE users (
     user_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
@@ -56,6 +63,7 @@ CREATE TABLE animals (
     description TEXT,
     status VARCHAR(30) DEFAULT 'AVAILABLE',
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    deleted_at TIMESTAMP,
 
     CONSTRAINT fk_animal_organization
         FOREIGN KEY (organization_id)
